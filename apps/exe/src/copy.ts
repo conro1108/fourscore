@@ -1,6 +1,6 @@
 /**
  * Every string BOARD.EXE says, in one place. Voice: see DIRECTION.md.
- * Confidence law (CLAUDE.md): proven copy is flat, estimated copy hedges,
+ * Confidence law (AGENTS.md): proven copy is flat, estimated copy hedges,
  * and the machinery is never named.
  */
 

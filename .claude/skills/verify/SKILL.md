@@ -35,7 +35,7 @@ npm run measure:solve -- live connect4  # only if the solver or exactFrom moved
 npm run measure:bench                   # only if you touched the hot path
 ```
 
-Read `apps/exe/../../CLAUDE.md`'s ladder section before reacting to a soft
+Read `apps/exe/../../AGENTS.md`'s ladder section before reacting to a soft
 rung — several are known-soft and documented in `feature_ideas.md`. A rung
 that *inverted* is a real failure; a rung at 60% may be the top of the ladder
 being flat.

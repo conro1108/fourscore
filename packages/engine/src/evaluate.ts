@@ -1,7 +1,7 @@
 /**
  * Heuristic evaluator and the depth-limited search over it. Weights are
  * personality as much as strength; tune ladder strength with slip/depth
- * (CLAUDE.md § ladder). Scores are `WIN_SCORE - ply` for seen wins, else `evaluate`.
+ * (AGENTS.md § ladder). Scores are `WIN_SCORE - ply` for seen wins, else `evaluate`.
  */
 
 import { CONNECT4, Position, type Variant, computeAlignmentSpots, popcount } from "./board.js";
@@ -115,7 +115,7 @@ export interface HeuristicResult {
 /**
  * Depth-limited negamax scoring every legal move. One node budget is shared
  * across root moves; once exhausted the rest are evaluated statically with no
- * signal in the output (CLAUDE.md § depth is not portable).
+ * signal in the output (AGENTS.md § depth is not portable).
  */
 export function searchHeuristic(
   p: Position,

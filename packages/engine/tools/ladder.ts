@@ -1,5 +1,5 @@
 /**
- * Head-to-head rung sweep — the real ladder measurement (CLAUDE.md § ladder).
+ * Head-to-head rung sweep — the real ladder measurement (AGENTS.md § ladder).
  * Run after any retune or new variant.
  *
  *   npx vite-node packages/engine/tools/ladder.ts -- connect5 8

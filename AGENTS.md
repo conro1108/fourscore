@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 A possessed Win95 desktop full of games: SOL.EXE, CHESS, CHECKERS, MINES,
 SNAKE, PAINT, a shell. BOARD.EXE is the original: Connect 4/5/6/7 against a

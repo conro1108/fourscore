@@ -3,7 +3,7 @@
  * `height + 1` bits, bottom row first, top bit of each column a permanent zero
  * sentinel. `position` = discs of the player to move, `mask` = all discs;
  * opponent = `position ^ mask`. Playing a move flips perspective (plain negamax).
- * bigint, not number: 7x6 already needs 49 bits. See CLAUDE.md § bitboard packing.
+ * bigint, not number: 7x6 already needs 49 bits. See AGENTS.md § bitboard packing.
  */
 
 const ONE = 1n;

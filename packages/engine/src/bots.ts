@@ -2,7 +2,7 @@
  * The roster. Each bot is a weight vector (personality) plus depth, `slipRate`
  * and per-variant `exactFrom`. Slip schedule decays geometrically up the ladder
  * (0.5 … 0.008, 0); a cliff between adjacent rungs reads as "too hard too fast".
- * Retunes go through tools/ladder.ts — see CLAUDE.md § ladder.
+ * Retunes go through tools/ladder.ts — see AGENTS.md § ladder.
  */
 
 import { CONNECT4, Position, type Variant } from "./board.js";
@@ -208,7 +208,7 @@ export const weightsFor = (bot: BotProfile, v: Variant): EvalWeights =>
 /**
  * Depth normalised by log(width)/log(7) so the tree stays about the same size;
  * an unscaled depth blows the shared node budget and the bot goes nearly blind
- * (CLAUDE.md § depth is not portable). Identity on Connect 4.
+ * (AGENTS.md § depth is not portable). Identity on Connect 4.
  */
 export function depthFor(bot: BotProfile, v: Variant): number {
   const override = bot.depthByVariant?.[v.id];

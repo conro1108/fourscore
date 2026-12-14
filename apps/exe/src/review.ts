@@ -1,7 +1,7 @@
 /**
  * REVIEW.EXE: the finished game, walkable (←/→, row click, curve click).
  * One request per opening, on the analysis worker so live play never queues
- * behind it. Confidence law (CLAUDE.md): one solid line, no legend, hedged
+ * behind it. Confidence law (AGENTS.md): one solid line, no legend, hedged
  * copy for estimates. Positions are replayed through the engine's `Match`.
  */
 

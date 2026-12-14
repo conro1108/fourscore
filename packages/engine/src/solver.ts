@@ -38,7 +38,7 @@ export const TT_MAX_KEY_BITS = 4 * 32 + 53;
  * Fixed-size transposition table. Keys are split across lanes because a single
  * float64 rounds silently past 53 bits and the solver then returns wrong scores
  * with no error. Collisions overwrite (a wrong hit only costs a re-search) —
- * safe only while the key comparison is exact. See CLAUDE.md § TT key.
+ * safe only while the key comparison is exact. See AGENTS.md § TT key.
  */
 export class TranspositionTable {
   private readonly size: number;

@@ -2,7 +2,7 @@
  * Match state and the post-game review. Every ply carries a `source`: `proven`
  * is a fact, `estimated` is this engine's read. An estimated ply may never set
  * `turningPoint`, and the advantage axis keeps proven strictly above estimated.
- * See CLAUDE.md § say what the solver actually knows.
+ * See AGENTS.md § say what the solver actually knows.
  */
 
 import { CONNECT4, Position, type Cell, type Player, type Variant } from "./board.js";
